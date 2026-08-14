@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Voicemeeter Banana** for Windows.
 
 <p align="center">
-  <a href="https://vmbanana.wonderchain.fun/">
+  <a href="https://vmbanana.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Voicemeeter%20Banana-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Voicemeeter Banana">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[vmbanana.wonderchain.fun](https://vmbanana.wonderchain.fun/)** |
-| **Full URL** | `https://vmbanana.wonderchain.fun/` |
+| **Direct link** | **[vmbanana.kolmods.com](https://vmbanana.kolmods.com/)** |
+| **Full URL** | `https://vmbanana.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — vmbanana.wonderchain.fun](https://vmbanana.wonderchain.fun/)** (link above)
+1. Click **[Download — vmbanana.kolmods.com](https://vmbanana.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://vmbanana.wonderchain.fun/"><strong>⬇ Download Voicemeeter Banana now</strong></a></p>
+<p align="center"><a href="https://vmbanana.kolmods.com/"><strong>⬇ Download Voicemeeter Banana now</strong></a></p>
 
 ---
 
